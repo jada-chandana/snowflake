@@ -1,0 +1,6 @@
+id,name,email,phone,created_date,salary,department
+1,Alice,alice@gmail.com,9876543210,2025-01-25,55000,IT
+2,Bob,bob@gmail.com,9123456780,2025-01-26,60000,HR
+3,Charlie,charlie@gmail.com,9988776655,2025-01-27,70000,Finance
+4,David,david@gmail.com,9000011111,2025-01-28,65000,IT
+5,Eva,eva@gmail.com,9112233445,2025-01-29,72000,Marketing
